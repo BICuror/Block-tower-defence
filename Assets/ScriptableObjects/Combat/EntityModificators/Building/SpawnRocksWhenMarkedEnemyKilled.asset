@@ -23,14 +23,15 @@ MonoBehaviour:
       _floatArgument: 0.75
       _stringArgument: 
       _gameObjectArgument: {fileID: 0}
-      _entityModificatorData: {fileID: 0}
+      entityModificatorConfig: {fileID: 0}
       _entityEffectParticleHandler: {fileID: 0}
       _entityObjectModifierPrefab: {fileID: 0}
       _layerSetting: {fileID: 11400000, guid: 48ac404c03e63134ab225bbbc8d40560, type: 2}
-      _additionalEnemyGroupData:
+      _additionalEnemyGroupDataConfig:
         _amountMultiplier: 0
         _groupParts: []
       _sprite: {fileID: 0}
+      _statConfig: {fileID: 0}
     - _argumentType: 2
       _argumentName: RockTowerPrefab
       _intArgument: 0
@@ -38,14 +39,15 @@ MonoBehaviour:
       _floatArgument: 0.2
       _stringArgument: 
       _gameObjectArgument: {fileID: 4898836349792692550, guid: ec2db674a17c02047b3470e14d6f8f11, type: 3}
-      _entityModificatorData: {fileID: 0}
+      entityModificatorConfig: {fileID: 0}
       _entityEffectParticleHandler: {fileID: 0}
       _entityObjectModifierPrefab: {fileID: 0}
       _layerSetting: {fileID: 0}
-      _additionalEnemyGroupData:
+      _additionalEnemyGroupDataConfig:
         _amountMultiplier: 0
         _groupParts: []
       _sprite: {fileID: 0}
+      _statConfig: {fileID: 0}
   _canBeAppliedConditionContainer:
     _requiredConditionLogic: 0
     _conditions: []
@@ -53,43 +55,30 @@ MonoBehaviour:
     _commands: []
     _events: []
     _subDomains: []
+    _arguments: []
   _itemTypeContainers:
   - _itemTypeName: ConvertMarkedEnemiesIntoRockOnKill
     AllEffectTypeNames:
     - AddIconEntityModificator
     - AOEMortarExplotion
-    - ApplyEffectOnActivation
-    - ApplyEntityEffectOnHit
     - ApplyEntityModificatorIfFullHP
     - ApplyEntityModificatorIfNotFullHP
     - ApplyModificatorOnIdleStartRemoveUponPickup
     - ApplyModifierUntilPickUpEntityModifier
-    - ApplyPermamentEntityEffect
-    - AttackAllEnemiesInAreaCycle
-    - AttackAllEnemiesInAreaEntityModificator
     - BombsLeaveBlockTowers
     - ConvertMarkedEnemiesIntoRockOnKill
     - CreateAOEOnBuild
     - CreateAOEOnKill
-    - CreateBombsAtWaveStart
+    - CreateBombs
     - CreateEggOnDeath
     - CreateHealingOrbsOnKill
     - CreateTemporaryBuilding
     - CustomParticleEntityModifier
-    - DamageModifierEntityModificator
-    - DealMoreDamageWhenMoreCrystalsSelected
-    - EntityModificatorGlobalStatChange
     - EntityModificatorStatChange
-    - EntityModificatorStatConvert
-    - EntityModificatorStatCreate
     - ExecuteEntitiesInArea
-    - FasterCycleUntilKill
     - GameObjectApplierEntityModificator
-    - GrantStatsToAllBuildingssOnDeathEntityModificator
     - HealAllBuidlingsOnDeathEntityModificator
-    - HealModifierEntityModificator
     - HeavyMortarCore
-    - IncreaseBuildTimeEachBuilt
     - InfernoDontResetChargeEntityModifier
     - InfernoExplodeOnFullCharge
     - InvincibleWhileBuidlging
@@ -97,28 +86,22 @@ MonoBehaviour:
     - InvokeOnBuildMultiplleTimesEntityModificator
     - LaunchArrowsOnKill
     - ModificatorObjectApplyerEntityModificator
-    - MoreDamageNearbyWater
     - MoveDiagonalyEntityModifier
-    - MultishotEntityModificator
-    - OnActivationInvokeTaskAndHurt
     - PiercingArrows
     - RerollAllUnusedItems
     - ReviveBuildingEntityModifier
-    - ScaleDamageWithHeight
-    - ShieldEntityModificator
     - ShootOnKill
     - SpawnCrystalForKills
     - StartBuildingProcessOnActionEntityModificator
     - StunOnLowHealthAndRegenerate
-    - TakeDamageUponPlacement
     - TemporaryEntityModificatorEntityModificatorApplier
-    - ToggleReachAreaScaleEntityModificator
   _tagsInclude: 0
   _buildingEntityTypeTags: 08000000
   _rarity: 2
   _tags: 0a00000012000000
   _hasStacks: 1
   _maxStacks: 3
+  _entitySetTypes: 
   _effectType: 0
   _showInInspector: 1
   _hasRequiredTags: 1
